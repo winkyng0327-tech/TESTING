@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 500" width="640" height="500" role="img" aria-label="主理人一人餅房 · 大坑小巷">
+  <defs>
+    <linearGradient id="bgGrad_about-bakery" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF3EA"/>
+      <stop offset="100%" stop-color="#EFE4D6"/>
+    </linearGradient>
+    <filter id="softShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#2C221E" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+  <rect width="640" height="500" fill="url(#bgGrad_about-bakery)"/>
+  <circle cx="544" cy="90" r="110" fill="#5E7456" opacity="0.14"/>
+  <circle cx="89" cy="420" r="80" fill="#9E5A3B" opacity="0.12"/>
+  
+  <g filter="url(#softShadow)">
+    <rect x="175" y="110" width="290" height="220" rx="18" fill="#FFFFFF" stroke="#E0D5C5" stroke-width="3"/>
+    <path d="M175 165 L465 165" stroke="#E0D5C5" stroke-width="2"/>
+    <circle cx="320" cy="228" r="52" fill="#F3ECE2"/>
+    <path d="M292 224 C292 200, 348 200, 348 224 L348 250 L292 250 Z" fill="#9E5A3B"/>
+    <circle cx="320" cy="195" r="18" fill="#E8C6A8"/>
+    <path d="M296 142 L344 142" stroke="#9E5A3B" stroke-width="6" stroke-linecap="round"/>
+  </g>
+
+  <text x="320" y="430" text-anchor="middle" font-family="Noto Serif TC, serif" font-size="27" font-weight="700" fill="#2C221E">主理人一人餅房 · 大坑小巷</text>
+  <text x="320" y="462" text-anchor="middle" font-family="Noto Sans TC, sans-serif" font-size="16" fill="#63534B">減糖 30% · 無防腐劑 · 每日新鮮焗製</text>
+</svg>

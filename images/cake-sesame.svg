@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480" role="img" aria-label="黑芝麻豆腐戚風">
+  <defs>
+    <linearGradient id="bgGrad_cake-sesame" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F3F0EC"/>
+      <stop offset="100%" stop-color="#EFE4D6"/>
+    </linearGradient>
+    <filter id="softShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#2C221E" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+  <rect width="640" height="480" fill="url(#bgGrad_cake-sesame)"/>
+  <circle cx="544" cy="86" r="105" fill="#9E5A3B" opacity="0.14"/>
+  <circle cx="89" cy="403" r="76" fill="#4B4643" opacity="0.12"/>
+  
+  <g filter="url(#softShadow)">
+    <ellipse cx="320" cy="310" rx="145" ry="26" fill="#FFFFFF" stroke="#DFD3C3" stroke-width="2"/>
+    <rect x="202" y="182" width="236" height="114" rx="20" fill="#5A5552"/>
+    <ellipse cx="320" cy="182" rx="118" ry="22" fill="#EDE8E1"/>
+    <circle cx="320" cy="172" r="18" fill="#3D3936"/>
+  </g>
+
+  <text x="320" y="412" text-anchor="middle" font-family="Noto Serif TC, serif" font-size="26" font-weight="700" fill="#2C221E">黑芝麻豆腐戚風</text>
+  <text x="320" y="444" text-anchor="middle" font-family="Noto Sans TC, sans-serif" font-size="15" fill="#63534B">港式石磨芝麻 × 滑嫩豆乳忌廉</text>
+</svg>

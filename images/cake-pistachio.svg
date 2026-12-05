@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480" role="img" aria-label="開心果脆脆流心捲">
+  <defs>
+    <linearGradient id="bgGrad_cake-pistachio" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F4F6EE"/>
+      <stop offset="100%" stop-color="#EFE4D6"/>
+    </linearGradient>
+    <filter id="softShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#2C221E" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+  <rect width="640" height="480" fill="url(#bgGrad_cake-pistachio)"/>
+  <circle cx="544" cy="86" r="105" fill="#9E5A3B" opacity="0.14"/>
+  <circle cx="89" cy="403" r="76" fill="#6E8458" opacity="0.12"/>
+  
+  <g filter="url(#softShadow)">
+    <ellipse cx="320" cy="308" rx="150" ry="24" fill="#FFFFFF" stroke="#DFD3C3" stroke-width="2"/>
+    <rect x="195" y="205" width="250" height="88" rx="44" fill="#90A878"/>
+    <circle cx="405" cy="249" r="36" fill="#E8DFC8" stroke="#6E8458" stroke-width="6"/>
+    <circle cx="405" cy="249" r="15" fill="#7A9460"/>
+  </g>
+
+  <text x="320" y="412" text-anchor="middle" font-family="Noto Serif TC, serif" font-size="26" font-weight="700" fill="#2C221E">開心果脆脆流心捲</text>
+  <text x="320" y="444" text-anchor="middle" font-family="Noto Sans TC, sans-serif" font-size="15" fill="#63534B">西西里開心果醬 × 法式薄脆</text>
+</svg>

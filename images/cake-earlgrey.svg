@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480" role="img" aria-label="伯爵茶無花果戚風">
+  <defs>
+    <linearGradient id="bgGrad_cake-earlgrey" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F6F1EA"/>
+      <stop offset="100%" stop-color="#EFE4D6"/>
+    </linearGradient>
+    <filter id="softShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#2C221E" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+  <rect width="640" height="480" fill="url(#bgGrad_cake-earlgrey)"/>
+  <circle cx="544" cy="86" r="105" fill="#9E5A3B" opacity="0.14"/>
+  <circle cx="89" cy="403" r="76" fill="#7D3E58" opacity="0.12"/>
+  
+  <g filter="url(#softShadow)">
+    <ellipse cx="320" cy="310" rx="145" ry="26" fill="#FFFFFF" stroke="#DFD3C3" stroke-width="2"/>
+    <rect x="200" y="180" width="240" height="115" rx="22" fill="#F5ECE0" stroke="#D9C8B4" stroke-width="2"/>
+    <ellipse cx="320" cy="182" rx="120" ry="22" fill="#FFFDF9"/>
+    <circle cx="290" cy="168" r="16" fill="#7D3E58"/>
+    <circle cx="348" cy="168" r="16" fill="#7D3E58"/>
+    <circle cx="319" cy="158" r="14" fill="#A65A76"/>
+  </g>
+
+  <text x="320" y="412" text-anchor="middle" font-family="Noto Serif TC, serif" font-size="26" font-weight="700" fill="#2C221E">伯爵茶無花果戚風</text>
+  <text x="320" y="444" text-anchor="middle" font-family="Noto Sans TC, sans-serif" font-size="15" fill="#63534B">Twinings 茶香 × 法國淡忌廉</text>
+</svg>

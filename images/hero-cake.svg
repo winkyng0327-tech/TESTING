@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="拾味餅室 · 每日小批量手作">
+  <defs>
+    <linearGradient id="bgGrad_hero-cake" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF2E8"/>
+      <stop offset="100%" stop-color="#EFE4D6"/>
+    </linearGradient>
+    <filter id="softShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#2C221E" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+  <rect width="800" height="600" fill="url(#bgGrad_hero-cake)"/>
+  <circle cx="680" cy="108" r="132" fill="#5E7456" opacity="0.14"/>
+  <circle cx="112" cy="504" r="96" fill="#9E5A3B" opacity="0.12"/>
+  
+  <g filter="url(#softShadow)">
+    <ellipse cx="400" cy="405" rx="190" ry="34" fill="#FFFFFF" stroke="#DFD3C3" stroke-width="2"/>
+    <path d="M250 280 C250 250, 550 250, 550 280 L550 385 C550 412, 250 412, 250 385 Z" fill="#C98A63"/>
+    <ellipse cx="400" cy="280" rx="150" ry="34" fill="#8C4E32"/>
+    <path d="M252 288 Q285 322 315 292 Q345 330 380 294 Q415 326 448 292 Q482 325 516 290 Q536 305 548 288" fill="none" stroke="#5A301D" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="360" cy="264" r="14" fill="#FAF6F0"/>
+    <circle cx="400" cy="256" r="16" fill="#FAF6F0"/>
+    <circle cx="440" cy="264" r="14" fill="#FAF6F0"/>
+    <path d="M398 238 C410 218, 434 218, 428 240 C422 252, 402 248, 398 238 Z" fill="#5E7456"/>
+  </g>
+
+  <text x="400" y="516" text-anchor="middle" font-family="Noto Serif TC, serif" font-size="33" font-weight="700" fill="#2C221E">拾味餅室 · 每日小批量手作</text>
+  <text x="400" y="555" text-anchor="middle" font-family="Noto Sans TC, sans-serif" font-size="19" fill="#63534B">宇治焙茶麻糬巴斯克 × 手工茶香戚風</text>
+</svg>
